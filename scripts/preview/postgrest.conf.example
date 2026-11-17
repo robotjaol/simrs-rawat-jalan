@@ -1,0 +1,9 @@
+db-uri = "postgres://authenticator@127.0.0.1:54329/simrs"
+db-schemas = "public"
+db-anon-role = "anon"
+db-pool = 10
+server-host = "127.0.0.1"
+server-port = 3001
+jwt-secret = "preview-only-secret-preview-only-secret-0123"
+db-max-rows = 1000
+log-level = "warn"

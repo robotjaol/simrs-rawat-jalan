@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+next-env.d.ts
+coverage
+.vercel
+supabase/.temp
+supabase/.branches
+docs/screenshots-raw
